@@ -1,0 +1,1 @@
+{"root":["./src/main.ts","./src/types.ts","./src/api/index.ts","./src/app.vue","./src/components/inputpanel.vue","./src/components/parampanel.vue","./src/components/resultpanel.vue","./env.d.ts"],"version":"5.9.3"}
